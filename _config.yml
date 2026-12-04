@@ -102,3 +102,5 @@ theme: matery
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: ''
+
+# touch: 2026-12-04 13:32 触发 Pages 重新校验自定义域名
