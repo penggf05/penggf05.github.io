@@ -3,8 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "hexo generate",
-    "clean": "hexo clean",
+            "build": "npm run build:en && npm run build:zh",
+    "build:en": "hexo clean && hexo generate --config _config.yml,_config.en.yml",
+    "build:zh": "hexo clean --config _config.yml,_config.zh.yml && hexo generate --config _config.yml,_config.zh.yml",    "clean": "hexo clean",
     "deploy": "hexo deploy",
     "server": "hexo server"
   },

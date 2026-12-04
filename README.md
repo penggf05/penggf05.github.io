@@ -1,6 +1,6 @@
 # penggf05 站点源码
 
-- 线上地址：<https://penggf05.github.io/>
+- 线上地址：<https://bazarwoo.com/>（英文，默认）、<https://bazarwoo.com/zh/>（中文）
 - 仓库地址：<https://github.com/penggf05/penggf05.github.io>
 - 上游工作区：`Ganxy03/Hexo-Blogs` 的 `nodes/penggf05`
 
@@ -9,14 +9,30 @@
 ## 目录结构
 
 ```
-_config.yml          站点配置（标题、作者、url、主题）
-source/_posts/       文章，Markdown
-source/              页面、图片等静态资源
-themes/keep/         当前启用的主题
-scaffolds/           新建文章模板
-.github/workflows/   构建发布流程
-package.json         依赖清单
+_config.yml            站点基础配置（标题、作者、url、主题）
+_config.en.yml         英文站构建覆盖（ignore 中文文章）
+_config.zh.yml         中文站构建覆盖（/zh/ 路径，输出到 public_zh）
+source/_posts/en/      英文文章（默认语言）
+source/_posts/zh/      中文文章
+source/CNAME           自定义域名，Hexo 会原样拷到站点根
+source/ads.txt         AdSense 授权文件
+themes/matery/         当前启用的主题
+.github/workflows/     构建发布流程
+package.json           依赖清单
 ```
+
+## 双语言怎么工作的
+
+站点构建两次：英文出到根路径 `/`，中文出到 `/zh/`，页面右下角有 **EN / 中文** 切换。
+
+两种语言的文章**按目录隔离**，互不串场：
+
+| 目录 | 出现在 |
+|---|---|
+| `source/_posts/en/` | 英文站 `/` |
+| `source/_posts/zh/` | 中文站 `/zh/` |
+
+`permalink` 用的是 `:name`（文件名），所以同名的中英文文章会自动得到同一个 URL 路径，切换按钮正好能配对。
 
 ## 拉下来就能用
 
@@ -25,8 +41,9 @@ package.json         依赖清单
 ```bash
 git clone https://github.com/penggf05/penggf05.github.io.git
 cd penggf05.github.io
-npm ci                  # 按 package-lock.json 精确安装，别用 npm install
-npx hexo server         # 预览 http://localhost:4000/
+npm ci                    # 按 package-lock.json 精确安装，别用 npm install
+npx hexo server           # 预览英文站 http://localhost:4000/
+npx hexo server --config _config.yml,_config.zh.yml   # 预览中文站
 ```
 
 ## 怎么更新
@@ -40,50 +57,32 @@ npx hexo server         # 预览 http://localhost:4000/
 2. **写文章**
 
    ```bash
-   npx hexo new "文章标题"          # 生成 source/_posts/文章标题.md
+   npx hexo new "My New Post"          # 生成在 source/_posts/
    ```
 
-   也可以直接把 `.md` 丢进 `source/_posts/`。文件头要有 front-matter：
+   把它移到 `source/_posts/en/`（英文）或 `source/_posts/zh/`（中文）。
+   中文版建议和英文版**同名**，这样两者 URL 一致，切换按钮不会 404。
 
-   ```yaml
-   ---
-   title: 文章标题
-   date: 2026-12-04 10:00:00
-   tags:
-     - 标签
-   ---
-   ```
-
-3. **本地预览**：`npx hexo server`，改完刷新浏览器即可，不用重启。
-
-   > Keep 主题的配置在 `themes/keep/_config.yml`，站点级覆盖写在 `_config.yml` 的 `theme_config:` 下。
-
-4. **提交**
+3. **本地看效果**
 
    ```bash
-   git add -A
-   git commit -m "新增文章：xxx"
-   git push
+   npm run build:en      # 英文，输出 public/
+   npm run build:zh      # 中文，输出 public_zh/
    ```
 
-5. **等上线**：仓库 Actions 页面的 `Build and publish` 跑完（约 1 分钟），
-   它会 `npm ci` → `hexo generate` → 把 `public/` 强制推到 `gh-pages` → Pages 自动重新发布。
+4. **推送**
 
-只改配置（标题、主题、菜单）也一样：改 `_config.yml` → `git push` → 自动上线。
+   ```bash
+   git add -A && git commit -m "post: my new post" && git push
+   ```
 
-## 不要提交这些
+   推上去后 GitHub Actions 会重新构建并更新 `gh-pages`，一两分钟生效。
 
-`node_modules/`、`public/`、`db.json` 已在 `.gitignore` 里。换机器用 `npm ci` 重建就行，提交它们会让仓库变成几百 MB。
+## 不要提交的东西
 
-## 和工作区的关系（重要）
+`node_modules/`、`public/`、`public_zh/`、`db.json`、`_multiconfig.yml` 都已在 `.gitignore` 里。`public/` 是产物，提交上去会和 CI 打架。
 
-本仓库的 `main` 由上游 `Ganxy03/Hexo-Blogs` 的 Actions 用 `git subtree split` **强制推送**同步过来。
+## 和上游工作区的关系
 
-- 同一处改动**只在一个地方做**：要么在本仓库改，要么在工作区改。
-- 如果两边都改，下一次工作区同步会把本仓库的提交覆盖掉。
-
-打算长期直接在本仓库维护的话，把同步方向反过来（以节点仓库为准）更合适，改一次工作流即可。
-
-## 主题
-
-当前 `theme: keep`（Keep v4）。主题自带的 `package.json` 只用于主题自身开发，站点构建只用根目录 `package.json`。
+本仓库内容由 `Ganxy03/Hexo-Blogs` 的 `nodes/penggf05` 单向同步过来（`git subtree split` 后强推）。
+在工作区里改、推工作区 = 覆盖本仓库 `main`；直接在本仓库改，下次工作区同步会被覆盖。二选一，别两边同时改。
