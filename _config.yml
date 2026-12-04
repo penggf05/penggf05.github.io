@@ -104,3 +104,7 @@ deploy:
   type: ''
 
 # touch: 2026-12-04 13:32 触发 Pages 重新校验自定义域名
+
+# Markdown 渲染：图片/链接保留原文的相对路径，双语站点（/ 与 /zh/）才能共用同一份写法
+marked:
+  prependRoot: false
