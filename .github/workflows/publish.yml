@@ -61,9 +61,8 @@ jobs:
             done
           done
           if [ -d public/zh/zh ]; then echo "出现 /zh/zh/ 双层路径，检查 _config.zh.yml 的 root"; exit 1; fi
-          test -f public/CNAME || { echo "缺少 public/CNAME，自定义域名会失效"; exit 1; }
+          if [ -f public/CNAME ]; then echo "自定义域名: $(cat public/CNAME)"; else echo "未配置自定义域名，继续走 *.github.io"; fi
           test -f public/ads.txt || { echo "缺少 public/ads.txt"; exit 1; }
-          echo "域名: $(cat public/CNAME)"
           echo "ads.txt: $(cat public/ads.txt)"
           grep -q 'lang="en"' public/index.html || { echo "英文首页 lang 属性不对"; exit 1; }
           grep -q 'lang="zh-CN"' public/zh/index.html || { echo "中文首页 lang 属性不对"; exit 1; }
