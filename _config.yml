@@ -4,7 +4,7 @@
 
 # Site
 title: penggf05
-subtitle: ''
+subtitle: 记录 · 折腾 · 复盘
 description: ''
 keywords:
 author: penggf05
@@ -97,7 +97,7 @@ ignore:
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
-theme: keep
+theme: matery
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
