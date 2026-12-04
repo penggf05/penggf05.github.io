@@ -50,9 +50,12 @@ hexo.extend.filter.register('after_render:html', function (str, data) {
   if (/\.html$/i.test(rel)) rel = ''; // 404.html 之类的独立页，回对应语言首页
   var suffix = rel ? (rel.slice(-1) === '/' ? rel : rel + '/') : '';
 
-  var enTarget = enUrl + '/' + suffix;
-  var zhTarget = zhUrl + '/' + suffix;
-  var cur = zhBuild ? zhTarget : enTarget;
+  // 站内切换一律用相对路径：换域名（github.io → 自定义域名）时不会指错地方
+  var enTarget = '/' + suffix;
+  var zhTarget = '/zh/' + suffix;
+  var enAbs = enUrl + '/' + suffix;
+  var zhAbs = zhUrl + '/' + suffix;
+  var cur = zhBuild ? zhAbs : enAbs;
 
   var pill =
     '<div class="' +
@@ -94,9 +97,9 @@ hexo.extend.filter.register('after_render:html', function (str, data) {
   var out = str.replace(/<html([^>]*?)\slang="[^"]*"/i, '<html$1 lang="' + (zhBuild ? 'zh-CN' : 'en') + '"');
 
   var head =
-    '<link rel="alternate" hreflang="en" href="' + enTarget + '">' +
-    '<link rel="alternate" hreflang="zh-CN" href="' + zhTarget + '">' +
-    '<link rel="alternate" hreflang="x-default" href="' + enTarget + '">' +
+    '<link rel="alternate" hreflang="en" href="' + enAbs + '">' +
+    '<link rel="alternate" hreflang="zh-CN" href="' + zhAbs + '">' +
+    '<link rel="alternate" hreflang="x-default" href="' + enAbs + '">' +
     '<link rel="canonical" href="' + cur + '">';
   out = /<\/head>/i.test(out) ? out.replace(/<\/head>/i, head + '</head>') : out;
 
