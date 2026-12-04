@@ -1,0 +1,52 @@
+name: Build and publish
+
+# 本仓库 main 只放源码。推送到 main 后自动构建，把 public/ 推到 gh-pages 分支发布。
+# 单独 clone 本仓库也能完整构建，不依赖上游工作区。
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    name: 构建并发布
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: 安装依赖
+        run: npm ci --no-audit --no-fund
+
+      - name: 生成站点
+        run: |
+          set -euo pipefail
+          npx hexo generate
+          touch public/.nojekyll
+
+      - name: 发布到 gh-pages
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd public
+          git init -q -b gh-pages
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "build: ${GITHUB_SHA:0:7}"
+          git push --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:gh-pages
+          echo "已发布 -> ${GITHUB_REPOSITORY}:gh-pages"
