@@ -3,13 +3,14 @@ title: "Seven in the Morning at a Jiangnan Wet Market"
 date: 2026-12-18 08:40:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Jiaxing
   - Market
   - Food
   - Jiangnan
   - Morning
+img: /images/market/entrance.jpg
 ---
 
 The one place in a Chinese city that restarts every day is the wet market.

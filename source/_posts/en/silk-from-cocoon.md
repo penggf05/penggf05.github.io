@@ -3,7 +3,7 @@ title: "The Other Side of Silk: From One Cocoon to a Quilt"
 date: 2026-12-16 09:30:00
 lang: en
 categories:
-  - Travel
+  - Objects
 tags:
   - Tongxiang
   - Huzhou
@@ -11,6 +11,7 @@ tags:
   - Silk
   - Craft
   - Jiangnan
+img: /images/silk/cocoons.jpg
 ---
 
 At the end of May in Tongxiang, the mulberry trees along the lanes have been cut back to waist height.

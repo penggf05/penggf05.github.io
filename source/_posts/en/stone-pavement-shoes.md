@@ -3,12 +3,13 @@ title: "One Pair of Shoes for Stone Paving: What Survives a Whole Day"
 date: 2026-12-15 14:40:00
 lang: en
 categories:
-  - Travel
+  - Objects
 tags:
   - Jiangnan
   - Gear
   - Walking
   - Practical
+img: /images/shoes/feet-on-stones.jpg
 ---
 
 Twenty thousand steps a day is normal in a Jiangnan water town. Stone flags, stepped bridges, wet lanes, rain that arrives without warning — the demands on footwear are nothing like a city.

@@ -3,13 +3,14 @@ title: "Huzhou: The City Next to Taihu Lake That People Skip Past"
 date: 2026-12-21 10:00:00
 lang: en
 categories:
-  - Travel
+  - Towns
 tags:
   - Huzhou
   - Taihu Lake
   - Jiangnan
   - City
   - Old Town
+img: /images/huzhou/old-lane.jpg
 ---
 
 Open a map of the Yangtze Delta and Huzhou sits between Suzhou and Hangzhou, pressed against the north shore of Taihu Lake.

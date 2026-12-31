@@ -3,13 +3,14 @@ title: "The Last Three Kilometres: Getting from a Jiangnan High-Speed Station to
 date: 2026-12-17 09:20:00
 lang: en
 categories:
-  - Travel
+  - Getting Around
 tags:
   - Jiaxing
   - Suzhou
   - Shaoxing
   - Transport
   - Jiangnan
+img: /images/lastkm/platform.jpg
 ---
 
 High-speed rail has compressed the distance between Jiangnan's cities to about an hour. Then it hands you the awkward part: the platform to the old town.

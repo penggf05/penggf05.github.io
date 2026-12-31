@@ -3,13 +3,14 @@ title: 湖州：一座挨着太湖、却常被跳过的城
 date: 2026-12-21 10:00:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 城
 tags:
   - 湖州
   - 太湖
   - 江南
   - 城市
   - 古镇
+img: /images/huzhou/old-lane.jpg
 ---
 
 打开长三角的旅行地图，湖州夹在苏州和杭州之间，北边贴着太湖。

@@ -3,12 +3,13 @@ title: "Cycling the Riverbanks in a Jiangnan Winter"
 date: 2026-12-22 10:00:00
 lang: en
 categories:
-  - Travel
+  - Getting Around
 tags:
   - Jiaxing
   - Jiangnan
   - Cycling
   - Winter
+img: /images/riverride/riverside-path.jpg
 ---
 
 In summer the riverbank is for visitors: willows hang low over half the path, the water throws back white light, and there are people everywhere. By December the willows are bare branches, the reeds have gone the colour of straw, and the cycle path is empty.

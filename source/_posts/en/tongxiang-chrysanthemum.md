@@ -3,11 +3,12 @@ title: "A Single White Chrysanthemum: Picking, Steaming, Drying, and a Winter Cu
 date: 2026-12-28 08:40:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Tongxiang
   - Food
   - Craft
+img: /images/chrysanth/field.jpg
 ---
 
 By late November the flower season in Jiangnan should be over. The rapeseed is cut, the osmanthus has dropped, and the fields are nothing but stubble and a thin layer of mud. Yet around Shimen and Tongfu in Tongxiang, the fields turn white again — from a distance it looks like a light dusting of snow on the ridges, and only up close do you see that it is tens of thousands of small white flowers, each the size of a fingernail, packed onto the branches. This is the Hang white chrysanthemum. It is not a flower grown in pots to be admired; it is a crop planted field by field and sold by weight.

@@ -3,13 +3,14 @@ title: 自驾、高铁、大巴：长三角出行算一笔时间账
 date: 2026-12-21 09:20:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 行
 tags:
   - 交通
   - 长三角
   - 自驾
   - 高铁
   - 实用
+img: /images/transport/hsr-platform.jpg
 ---
 
 从嘉兴去上海、杭州、苏州、湖州，到底自驾还是坐高铁？

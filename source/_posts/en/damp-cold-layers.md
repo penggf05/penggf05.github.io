@@ -3,12 +3,13 @@ title: "Damp Cold: How to Dress for a Jiangnan Winter"
 date: 2026-12-22 09:20:00
 lang: en
 categories:
-  - Travel
+  - Stay
 tags:
   - Jiaxing
   - Jiangnan
   - Clothing
   - Winter
+img: /images/dampcold/damp-laundry.jpg
 ---
 
 Visitors from the north tend to say the same thing after a winter in Jiaxing: "It is only three degrees here — why does it feel colder than minus ten back home?"

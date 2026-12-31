@@ -4,44 +4,38 @@
     <%- partial('_partial/bg-cover') %>
 <% } %>
 <%- partial('_partial/bg-video') %>
-<main class="content">
 
-    <% if (page.current === 1
-            && ((theme.dream.enable || theme.music.enable)
-                    || theme.video.enable || theme.recommend.enable)) { %>
-    <div id="indexCard" class="index-card">
-        <div class="container ">
-            <div class="card">
-                <div class="card-content">
-                    <% if (theme.dream.enable) { %>
-                        <%- partial('_widget/dream') %>
-                    <% } %>
-
-                    <% if (theme.music.enable && !theme.music.fixed) { %>
-                        <%- partial('_widget/music') %>
-                        <% } %>
-
-                    <% if (theme.video.enable && ( theme.video.url || theme.video.iframeUrl ) ) { %>
-                        <%- partial('_widget/video') %>
-                    <% } %>
-
-                    <% if (theme.recommend.enable) { %>
-                    <div id="recommend-sections" class="recommend">
-                        <%- partial('_widget/recommend') %>
-                    </div>
-                    <% } %>
-                </div>
-            </div>
-        </div>
-    </div>
-    <% }%>
-
-    <%
+<%
+    var lang = config.language || 'en';
+    var zh = lang.indexOf('zh') === 0;
+    var copy = zh ? {
+        latest: '最近写的',
+        latestNote: '每个工作日三篇，中文与英文各一份',
+        topics: '按主题读',
+        topicsNote: '衣食住行，加上走过的城',
+        more: '更多文章'
+    } : {
+        latest: 'Latest notes',
+        latestNote: 'Three pieces every weekday, in Chinese and in English',
+        topics: 'Read by topic',
+        topicsNote: 'Food, clothes, rooms, roads — and the towns in between',
+        more: 'Older notes'
+    };
+    var topicList = zh ? [
+        { key: '食', url: '/categories/food/', name: '食', desc: '一碗面、一块糕、一锅菜饭' },
+        { key: '住', url: '/categories/stay/', name: '住', desc: '民宿、老宅、粮仓改的客房' },
+        { key: '行', url: '/categories/going/', name: '行', desc: '一小时圈、慢车、最后一公里' },
+        { key: '器物', url: '/categories/objects/', name: '器物', desc: '伞、竹器、蓝布、暖具' },
+        { key: '城', url: '/categories/towns/', name: '城', desc: '水乡、老城、巷子与河' }
+    ] : [
+        { key: 'Food', url: '/categories/food/', name: 'Food', desc: 'Noodles, rice cakes, one-pot dinners' },
+        { key: 'Stay', url: '/categories/stay/', name: 'Stay', desc: 'Guesthouses, old houses, a converted granary' },
+        { key: 'Getting Around', url: '/categories/going/', name: 'Getting Around', desc: 'The one-hour ring, slow trains, the last kilometre' },
+        { key: 'Objects', url: '/categories/objects/', name: 'Objects', desc: 'Umbrellas, bamboo, indigo cloth, bed warmers' },
+        { key: 'Towns', url: '/categories/towns/', name: 'Towns', desc: 'Water towns, old streets, lanes and canals' }
+    ];
     var hashCode = function (str) {
-        if (!str && str.length === 0) {
-            return 0;
-        }
-
+        if (!str && str.length === 0) { return 0; }
         var hash = 0;
         for (var i = 0, len = str.length; i < len; i++) {
             hash = ((hash << 5) - hash) + str.charCodeAt(i);
@@ -49,82 +43,84 @@
         }
         return hash;
     };
-    %>
+%>
 
-    <!-- 所有文章卡片 -->
-    <article id="articles" class="container articles">
+<main class="content home-content">
+
+    <article id="articles" class="container home-articles">
+
+        <div class="section-head">
+            <h2 class="section-title"><%= copy.latest %></h2>
+            <p class="section-note"><%= copy.latestNote %></p>
+        </div>
+
         <div class="row article-row">
-            <% page.posts.forEach(post => { %>
-            <% if (post.hide != true)  { %> <!-- 隐藏某个文章 -->
-            <div class="article col s12 m6 l4" data-aos="zoom-in">
+            <% page.posts.forEach(function (post, idx) { %>
+            <% if (post.hide != true) { %>
+            <div class="article col s12 <%= idx === 0 && page.current === 1 ? 'featured' : 'm6 l4' %>">
                 <div class="card">
-                    <a href="<%- url_for(post.path) %>">
+                    <a href="<%- url_for(post.path) %>" class="card-link">
                         <div class="card-image">
                             <% if (post.img) { %>
-                            <img src="<%- url_for(post.img) %>" class="responsive-img" alt="<%= post.title %>">
+                            <img src="<%- url_for(post.img) %>" class="responsive-img" alt="<%= post.title %>" loading="lazy">
                             <% } else { %>
                             <%
-                                var featureimg = '/medias/featureimages/0.jpg';
                                 var featureImages = theme.featureImages;
-                                if (!featureImages || featureImages.length == 0) {
-                                    return featureimg;
-                                }
-                                featureimg = featureImages[Math.abs(hashCode(post.title) % featureImages.length)]
+                                var featureimg = (featureImages && featureImages.length) ?
+                                        featureImages[Math.abs(hashCode(post.title) % featureImages.length)] :
+                                        '/images/site/banner-1.jpg';
                             %>
-                            <img src="<%- theme.jsDelivr.url %><%- url_for(featureimg) %>" class="responsive-img" alt="<%= post.title %>">
+                            <img src="<%- theme.jsDelivr.url %><%- url_for(featureimg) %>" class="responsive-img" alt="<%= post.title %>" loading="lazy">
                             <% } %>
-                            <span class="card-title"><%= post.title %></span>
+                        </div>
+                        <div class="card-content article-content">
+                            <h3 class="card-title"><%= post.title %></h3>
+                            <div class="summary block-with-text">
+                                <% if (post.summary && post.summary.length > 0) { %>
+                                    <%- post.summary %>
+                                <% } else if (post.excerpt && post.excerpt.length > 0) { %>
+                                    <%- strip_html(post.excerpt).substring(0, 150) %>
+                                <% } else if (post.content && post.content.length > 0) { %>
+                                    <%- strip_html(post.content).substring(0, 150) %>
+                                <% } %>
+                            </div>
+                            <div class="publish-info">
+                                <span class="publish-date"><%= date(post.date, 'YYYY.MM.DD') %></span>
+                                <% if (post.categories && post.categories.length > 0) { %>
+                                <span class="publish-cat">
+                                    <% post.categories.forEach(function (category) { %>
+                                    <a href="<%- url_for(category.path) %>" class="post-category"><%- category.name %></a>
+                                    <% }); %>
+                                </span>
+                                <% } %>
+                            </div>
                         </div>
                     </a>
-
-                    <div class="card-content article-content">
-                        <div class="summary block-with-text">
-                            <% if (post.summary && post.summary.length > 0) { %>
-                                <%- post.summary %>
-                            <% } else if (post.excerpt && post.excerpt.length > 0) { %>
-                                <%- strip_html(post.excerpt).substring(0, 120) %>
-                            <% } else if (post.content && post.content.length > 0) { %>
-                                <%- strip_html(post.content).substring(0, 120) %>
-                            <% } %>
-                        </div>
-                        <div class="publish-info">
-                            <span class="publish-date">
-                                <i class="far fa-clock fa-fw icon-date"></i><%= date(post.date, config.date_format) %>
-                            </span>
-                            <span class="publish-author">
-                                <% if (post.categories && post.categories.length > 0) { %>
-                                <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                <% post.categories.forEach(category => { %>
-                                <a href="<%- url_for(category.path) %>" class="post-category">
-                                    <%- category.name %>
-                                </a>
-                                <% }); %>
-                                <% } else if (post.author && post.author.length > 0) { %>
-                                <i class="fas fa-user fa-fw"></i>
-                                <%- post.author %>
-                                <% } else { %>
-                                <i class="fas fa-user fa-fw"></i>
-                                <%- config.author %>
-                                <% } %>
-                            </span>
-                        </div>
-                    </div>
-
-                    <% if(post.tags && post.tags.length > 0) { %>
-                    <div class="card-action article-tags">
-                        <% post.tags.forEach(tag => { %>
-                        <a href="<%- url_for(tag.path) %>">
-                            <span class="chip bg-color"><%= tag.name %></span>
-                        </a>
-                        <% }); %>
-                    </div>
-                    <% } %>
                 </div>
             </div>
-            <% } %>  <!-- 隐藏某个文章 -->
+            <% } %>
             <% }); %>
         </div>
     </article>
+
+    <% if (page.current === 1) { %>
+    <section class="home-topics">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title"><%= copy.topics %></h2>
+                <p class="section-note"><%= copy.topicsNote %></p>
+            </div>
+            <div class="topic-grid">
+                <% topicList.forEach(function (topic) { %>
+                <a class="topic-card" href="<%- url_for(topic.url) %>">
+                    <span class="topic-name"><%= topic.name %></span>
+                    <span class="topic-desc"><%= topic.desc %></span>
+                </a>
+                <% }); %>
+            </div>
+        </div>
+    </section>
+    <% } %>
 
 </main>
 

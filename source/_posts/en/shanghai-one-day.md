@@ -3,11 +3,12 @@ title: "One Day in Shanghai, Sliced Sideways: From Breakfast Stall to Night Wok"
 date: 2026-12-24 09:20:00
 lang: en
 categories:
-  - Travel
+  - Towns
 tags:
   - Shanghai
   - City Walk
   - Itinerary
+img: /images/shanghai/shengjian.jpg
 ---
 
 Most people see Shanghai vertically. You stand on the Bund, look up at Lujiazui, tilt your head back at the towers. The view is spectacular and very short — once you have looked, there is little else to do.

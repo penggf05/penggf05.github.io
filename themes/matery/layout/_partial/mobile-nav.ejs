@@ -1,68 +1,61 @@
 <%
-var configRoot = config.root
-configRoot = (configRoot === null || configRoot === undefined || configRoot === '/') ? '' : configRoot;
+var lang = config.language || 'en';
+var zh = lang.indexOf('zh') === 0;
+var t = zh ? {
+    home: '首页', topics: '主题', archives: '归档', about: '关于',
+    subs: [
+        { name: '食', url: '/categories/food/' },
+        { name: '住', url: '/categories/stay/' },
+        { name: '行', url: '/categories/going/' },
+        { name: '器物', url: '/categories/objects/' },
+        { name: '城', url: '/categories/towns/' }
+    ]
+} : {
+    home: 'Home', topics: 'Topics', archives: 'Archive', about: 'About',
+    subs: [
+        { name: 'Food', url: '/categories/food/' },
+        { name: 'Stay', url: '/categories/stay/' },
+        { name: 'Getting Around', url: '/categories/going/' },
+        { name: 'Objects', url: '/categories/objects/' },
+        { name: 'Towns', url: '/categories/towns/' }
+    ]
+};
+var desc = config.description || config.subtitle || '';
 %>
 <div id="mobile-nav" class="side-nav sidenav">
 
-    <div class="mobile-head bg-color">
-        <% if (theme.logo !== undefined && theme.logo.length > 0) { %>
-        <img src="<%- theme.jsDelivr.url %><%- url_for(theme.logo) %>" class="logo-img circle responsive-img">
-        <% } %>
+    <div class="mobile-head">
         <div class="logo-name"><%= config.title %></div>
-        <div class="logo-desc">
-            <% if (config.description && config.description.length > 0) { %>
-            <%= config.description %>
-            <% } else { %>
-            Never really desperate, only the lost of the soul.
-            <% } %>
-        </div>
+        <div class="logo-desc"><%= desc %></div>
     </div>
 
     <ul class="menu-list mobile-menu-list">
-        <% Object.keys(theme.menu).forEach(function(key) { %>
         <li class="m-nav-item">
-	  <% if(!theme.menu[key].children) { %>
-		<a href="<%- url_for(theme.menu[key].url) %>" class="waves-effect waves-light">
-			<% if (theme.menu[key].icon && theme.menu[key].icon.length > 0) { %>
-			    <i class="fa-fw <%- theme.menu[key].icon %>"></i>
-			<% } else { %>
-				<i class="fas fa-fw fa-link"></i>
-			<% } %>
-			<%- __(key) %>
-		</a>
-          <% } else { %>
-		<a href="javascript:;">
-			<% if (theme.menu[key].icon && theme.menu[key].icon.length > 0) { %>
-				<i class="fa-fw <%- theme.menu[key].icon %>"></i>
-			<% } else { %>
-				<i class="fas fa-fw fa-link"></i>
-			<% } %>
-			<%- __(key) %>
-			<span class="m-icon"><i class="fas fa-chevron-right"></i></span>
-		</a>
-            <ul <%if(theme.navMenu&&theme.navMenu.bgColor){%> style="background: <%-theme.navMenu.bgColor%>;"<%}%> >
-              <% for(let childrenLink of theme.menu[key].children){ %>
-                <li>
-
-                  <a href="<%- url_for(childrenLink.url)%> " style="margin-left:<% if (theme.navMenu && theme.navMenu.mleft) {%>50px<%}else{%>75px<%}%>">
-				  <% if (childrenLink.icon && childrenLink.icon.length > 0) { %>
-				   <i class="fa <%- childrenLink.icon %>" style="position: absolute;left:<%if(theme.navMenu&&theme.navMenu.mleft){%>28px<%}else{%>50px<%}%>" ></i>
-			      <% } %>
-		          <span><%- childrenLink.name %></span>
-                  </a>
-                </li>
-              <% } %>
-            </ul>
-          <% } %>
-        </li>
-        <% }); %>
-        <% if (theme.githubLink && theme.githubLink.enable) { %>
-        <li><div class="divider"></div></li>
-        <li>
-            <a href="<%- theme.githubLink.url %>" class="waves-effect waves-light" target="_blank">
-                <i class="fab fa-github-square fa-fw"></i><%- theme.githubLink.title %>
+            <a href="<%- url_for('/') %>" class="waves-effect waves-light">
+                <i class="fas fa-fw fa-home"></i><%- t.home %>
             </a>
         </li>
-        <% } %>
+        <li class="m-nav-item">
+            <a href="<%- url_for('/categories/') %>" class="waves-effect waves-light">
+                <i class="fas fa-fw fa-layer-group"></i><%- t.topics %>
+            </a>
+            <ul>
+                <% t.subs.forEach(function(item){ %>
+                <li>
+                    <a href="<%- url_for(item.url) %>" class="m-sub-link"><%- item.name %></a>
+                </li>
+                <% }); %>
+            </ul>
+        </li>
+        <li class="m-nav-item">
+            <a href="<%- url_for('/archives/') %>" class="waves-effect waves-light">
+                <i class="fas fa-fw fa-archive"></i><%- t.archives %>
+            </a>
+        </li>
+        <li class="m-nav-item">
+            <a href="<%- url_for('/about/') %>" class="waves-effect waves-light">
+                <i class="fas fa-fw fa-user"></i><%- t.about %>
+            </a>
+        </li>
     </ul>
 </div>

@@ -3,7 +3,7 @@ title: "One Night by the Water: Damp, Mould Smell and How to Dry a Room"
 date: 2026-12-16 10:00:00
 lang: en
 categories:
-  - Travel
+  - Stay
 tags:
   - Xitang
   - Wuzhen
@@ -11,6 +11,7 @@ tags:
   - Accommodation
   - Jiangnan
   - Practical
+img: /images/waterside/waterside-room.jpg
 ---
 
 You see "front row on the water" or "open the window onto the canal" and book it before you think twice.

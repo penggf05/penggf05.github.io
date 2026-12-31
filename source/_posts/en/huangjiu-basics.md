@@ -3,12 +3,13 @@ title: "Huangjiu for Beginners: Yuanhong, Jiafan, Shanniang and Xiangxue"
 date: 2026-12-15 11:10:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Shaoxing
   - Huangjiu
   - Food
   - Jiangnan
+img: /images/huangjiu/wine-jars.jpg
 ---
 
 Sit down in a small Shaoxing wine house for the first time and there is an awkward moment. The menu lists *yuanhong*, *jiafan*, *shanniang*, *xiangxue*, *huadiao* — five or six names, prices from very cheap to not cheap at all, and no visible difference.

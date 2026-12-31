@@ -3,13 +3,14 @@ title: "Nanxun: How One Town's Silk Money Built Three Kinds of Houses"
 date: 2026-12-18 10:00:00
 lang: en
 categories:
-  - Travel
+  - Towns
 tags:
   - Nanxun
   - Huzhou
   - Jiangnan
   - Architecture
   - Water Town
+img: /images/nanxun/hundred-houses.jpg
 ---
 
 Most water towns are one canal and two streets. Nanxun is not.

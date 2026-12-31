@@ -3,12 +3,13 @@ title: "Shaoxing: Courtyard Gatehouses, Foot-Rowed Boats and Three Streets"
 date: 2026-12-23 09:20:00
 lang: en
 categories:
-  - Travel
+  - Towns
 tags:
   - Shaoxing
   - Jiangnan
   - Old Town
   - Architecture
+img: /images/shaoxing/wupeng-boat.jpg
 ---
 
 Shaoxing has produced so many famous people that it is usually marketed as one thing: Lu Xun's hometown. But a city forced into the role of "somebody's hometown" is hard to walk seriously.

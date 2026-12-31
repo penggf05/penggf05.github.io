@@ -3,13 +3,14 @@ title: 菜场里的江南：早上七点进去，八点出来
 date: 2026-12-18 08:40:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 食
 tags:
   - 嘉兴
   - 菜场
   - 吃食
   - 江南
   - 清晨
+img: /images/market/entrance.jpg
 ---
 
 一座城市里，每天重启一次的地方是菜场。

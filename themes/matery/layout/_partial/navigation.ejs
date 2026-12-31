@@ -1,50 +1,55 @@
 <%
-    var configRoot = config.root
-    configRoot = (configRoot === null || configRoot === undefined || configRoot === '/') ? '' : configRoot;
+    var lang = config.language || 'en';
+    var zh = lang.indexOf('zh') === 0;
+    var t = zh ? {
+        home: '首页', topics: '主题', archives: '归档', about: '关于',
+        search: '搜索',
+        subs: [
+            { name: '食', url: '/categories/food/' },
+            { name: '住', url: '/categories/stay/' },
+            { name: '行', url: '/categories/going/' },
+            { name: '器物', url: '/categories/objects/' },
+            { name: '城', url: '/categories/towns/' }
+        ]
+    } : {
+        home: 'Home', topics: 'Topics', archives: 'Archive', about: 'About',
+        search: 'Search',
+        subs: [
+            { name: 'Food', url: '/categories/food/' },
+            { name: 'Stay', url: '/categories/stay/' },
+            { name: 'Getting Around', url: '/categories/going/' },
+            { name: 'Objects', url: '/categories/objects/' },
+            { name: 'Towns', url: '/categories/towns/' }
+        ]
+    };
 %>
 
 <a href="#" data-target="mobile-nav" class="sidenav-trigger button-collapse"><i class="fas fa-bars"></i></a>
 <ul class="right nav-menu">
-  <% Object.keys(theme.menu).forEach(function(key) { %>
-  <li class="hide-on-med-and-down nav-item">
-    <% if(!theme.menu[key].children) { %>
-    <a href="<%- url_for(theme.menu[key].url) %>" class="waves-effect waves-light">
-      <% if (theme.menu[key].icon && theme.menu[key].icon.length > 0) { %>
-      <i class="<%- theme.menu[key].icon %>" style="zoom: 0.6;"></i>
-      <% } %>
-      <span><%- __(key) %></span>
-    </a>
-    <% } else { %>
-    <a href="<%- theme.menu[key].url %>" class="waves-effect waves-light">
-
-      <% if (theme.menu[key].icon && theme.menu[key].icon.length > 0) { %>
-      <i class="<%- theme.menu[key].icon %>" style="zoom: 0.6;"></i>
-      <% } %>
-      <span><%- __(key) %></span>
-      <i class="fas fa-chevron-down" aria-hidden="true" style="zoom: 0.6;"></i>
-    </a>
-    <ul class="sub-nav menus_item_child ">
-      <% for(let childrenLink of theme.menu[key].children){ %>
-      <li>
-        <a href="<%- url_for(childrenLink.url)%>">
-          <% if (childrenLink.icon && childrenLink.icon.length > 0) { %>
-          <i class="<%- childrenLink.icon %>" style="margin-top: -20px; zoom: 0.6;"></i>
-          <% } %>
-          <span><%- childrenLink.name %></span>
-        </a>
-      </li>
-      <% } %>
-    </ul>
-    <% } %>
+  <li class="nav-item">
+    <a href="<%- url_for('/') %>" class="waves-effect"><span><%= t.home %></span></a>
   </li>
-  <% }); %>
+  <li class="nav-item nav-has-children">
+    <a href="<%- url_for('/categories/') %>" class="waves-effect"><span><%= t.topics %></span><i class="fas fa-chevron-down nav-caret"></i></a>
+    <ul class="sub-nav menus_item_child">
+      <% t.subs.forEach(function(item){ %>
+      <li><a href="<%- url_for(item.url) %>"><span><%= item.name %></span></a></li>
+      <% }); %>
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a href="<%- url_for('/archives/') %>" class="waves-effect"><span><%= t.archives %></span></a>
+  </li>
+  <li class="nav-item">
+    <a href="<%- url_for('/about/') %>" class="waves-effect"><span><%= t.about %></span></a>
+  </li>
   <li>
     <a href="#searchModal" class="modal-trigger waves-effect waves-light">
-      <i id="searchIcon" class="fas fa-search" title="<%= __('search') %>" style="zoom: 0.85;"></i>
+      <i id="searchIcon" class="fas fa-search" title="<%= t.search %>" style="zoom: 0.85;"></i>
     </a>
   </li>
   <li>
-    <a href="javascript:;" class="waves-effect waves-light" onclick="switchNightMode()" title="深色/浅色模式" >
+    <a href="javascript:;" class="waves-effect waves-light" onclick="switchNightMode()" title="深色/浅色模式">
       <i id="sum-moon-icon" class="fas fa-sun" style="zoom: 0.85;"></i>
     </a>
   </li>

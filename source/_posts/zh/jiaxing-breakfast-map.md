@@ -3,12 +3,13 @@ title: 嘉兴早餐地图：一笼烧卖、一碗粉丝汤、一碟咸豆花
 date: 2026-12-15 10:40:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 食
 tags:
   - 嘉兴
   - 早餐
   - 吃食
   - 江南
+img: /images/breakfast/shaomai.jpg
 ---
 
 六点半天刚亮，街角的早餐店已经把蒸笼摞到了齐胸高。

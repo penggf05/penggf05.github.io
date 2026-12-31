@@ -3,11 +3,12 @@ title: "The Other Side of Hangzhou: Canal, Mantoushan and Old Factories"
 date: 2026-12-25 08:40:00
 lang: en
 categories:
-  - Travel
+  - Towns
 tags:
   - Hangzhou
   - Canal
   - City Walk
+img: /images/hangzhou/gongchen-bridge.jpg
 ---
 
 Most visitors to Hangzhou walk one line: West Lake, Lingyin, Hefang Street. It is a good line, but it has been polished by repetition — clean, bright, always with someone arranging your next step.

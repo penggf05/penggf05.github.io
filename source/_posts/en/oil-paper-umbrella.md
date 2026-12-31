@@ -3,12 +3,13 @@ title: "The Oil-Paper Umbrella: Split Bamboo, Pasted Paper, Boiled Tung Oil"
 date: 2026-12-30 10:00:00
 lang: en
 categories:
-  - Travel
+  - Objects
 tags:
   - Craft
   - Objects
   - Rain
   - Hangzhou
+img: /images/umbrella/ribs.jpg
 ---
 
 In the countryside outside Hangzhou, one thing is still counted in "handles." Bamboo comes down from the hill, is sawn into lengths, split into strips, shaved into ribs. Paper is pasted on, tung oil brushed over, the thing is dried, opened — and it is an umbrella. A single umbrella takes about a week and more than twenty steps, and if anyone hurries at any of them, the canopy leaks, or warps, or moulds. Almost nobody carries one in the rain now, but inside the workshops the sequence has never stopped.

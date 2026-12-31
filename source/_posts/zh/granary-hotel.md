@@ -3,12 +3,13 @@ title: 住进一座粮仓：老粮库改成的房间
 date: 2026-12-15 12:10:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 住
 tags:
   - 江南
   - 住宿
   - 工业遗产
   - 建筑
+img: /images/granary/granary-exterior.jpg
 ---
 
 从外面看，它像一座小型的圆塔：灰白的抹灰墙面，四五个拱形小窗，顶上盖着锥形的铁皮顶。门口的牌子写着"XX 粮库"，但走进去不是稻谷，是一张床。

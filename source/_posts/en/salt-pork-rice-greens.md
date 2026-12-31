@@ -3,11 +3,12 @@ title: "A Pot of Salt-Pork Rice: The Easiest Winter Meal in Jiangnan"
 date: 2026-12-29 08:40:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Jiaxing
   - Food
   - Winter
+img: /images/saltpork/cured-meat.jpg
 ---
 
 In winter, a few extra things appear under the eaves of Jiangnan houses: salt-cured pork, sausages, air-dried chicken, a couple of cured fish. They hang there, swaying in the wind, fat running down the grain of the meat and staining the wall below a darker shade. Then one raw afternoon someone says, "let's just do a rice pot today" — and that meal needs no dishes at all. One pot to the table, a bowl of soup beside it, and winter passes.

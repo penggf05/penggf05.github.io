@@ -1,11 +1,22 @@
-<%- partial('_partial/bg-cover') %>
+<%
+    var zh = (config.language || 'en').indexOf('zh') === 0;
+    var tags = site.tags.toArray().sort(function (a, b) { return b.length - a.length; });
+%>
 
-<main class="content">
+<main class="content topics-page">
+    <div class="container topics-container">
+        <div class="section-head topics-head">
+            <h2 class="section-title"><%= zh ? '标签' : 'Tags' %></h2>
+            <p class="section-note"><%= zh ? '按出现次数排列，共 ' + tags.length + ' 个' : tags.length + ' tags, most used first' %></p>
+        </div>
 
-    <%- partial('_widget/tag-cloud') %>
-
-    <% if (site.tags && site.tags.length > 0) { %>
-    <%- partial('_widget/tag-wordcloud') %>
-    <% } %>
-
+        <div class="tag-index">
+            <% tags.slice(0, 80).forEach(function (tag) { %>
+            <a class="tag-index-item" href="<%- url_for(tag.path) %>">
+                <span class="tag-index-name"><%= tag.name %></span>
+                <span class="tag-index-count"><%= tag.length %></span>
+            </a>
+            <% }); %>
+        </div>
+    </div>
 </main>

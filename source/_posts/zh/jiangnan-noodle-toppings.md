@@ -3,13 +3,14 @@ title: 浇头：江南一碗面的全部心机
 date: 2026-12-15 08:40:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 食
 tags:
   - 嘉兴
   - 面
   - 吃食
   - 苏式面
   - 江南
+img: /images/noodles/suzhou-red-soup-noodle.jpg
 ---
 
 嘉兴人吃面，讲究从来不在面上，在浇头。

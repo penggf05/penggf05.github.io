@@ -3,13 +3,14 @@ title: "The Four Parts of a Zongzi: Rice, Pork, Leaves, String"
 date: 2026-12-14 14:20:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Jiaxing
   - Zongzi
   - Food
   - Craft
   - Jiangnan
+img: /images/zongzi/peeled-zongzi.jpg
 ---
 
 Morning in Jiaxing starts with a zongzi. Steamer baskets stack half a person high outside the small shops; lift a lid and the steam comes out in a sheet, the leaves gone from green to brown, the strings slick with condensation. You buy one, toss it between your palms because it is too hot to hold, and unwrap it slowly — the rice clings to the inside of the leaves, and scraping it off with your teeth is part of the ritual.

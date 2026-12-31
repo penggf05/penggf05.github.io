@@ -3,13 +3,14 @@ title: "Staying in a Jiangnan Courtyard House: What to Know Before Booking"
 date: 2026-12-21 08:40:00
 lang: en
 categories:
-  - Travel
+  - Stay
 tags:
   - Homestay
   - Jiangnan
   - Accommodation
   - Old Town
   - Practical
+img: /images/courtyard/courtyard.jpg
 ---
 
 The photo that sells a water-town guesthouse is rarely the bed. It is the courtyard: four whitewashed walls and black-tiled roofs around an open square of sky, light falling through, laundry hanging under the eaves.

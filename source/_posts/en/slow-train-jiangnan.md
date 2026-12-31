@@ -3,13 +3,14 @@ title: "The Slow Train Through Jiangnan: One Hundred Minutes Alone in a Green Ca
 date: 2026-12-18 09:20:00
 lang: en
 categories:
-  - Travel
+  - Getting Around
 tags:
   - Jiaxing
   - Shanghai
   - Slow Train
   - Transport
   - Jiangnan
+img: /images/slowtrain/carriage.jpg
 ---
 
 Jiaxing to Shanghai takes twenty-six minutes on a high-speed train. The same corridor takes an hour and a half to a hundred minutes on a conventional one.

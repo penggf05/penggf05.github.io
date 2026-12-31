@@ -3,12 +3,13 @@ title: "Mountain, Lake, Sea: A Day at Nanbei Lake in Haiyan"
 date: 2026-12-30 09:20:00
 lang: en
 categories:
-  - Travel
+  - Getting Around
 tags:
   - Jiaxing
   - Haiyan
   - Itinerary
   - Winter
+img: /images/nanbei/lake.jpg
 ---
 
 Drive south from Jiaxing, pass through Haiyan county town, and continue a dozen kilometres toward the coast. The road starts to run between low hills — a hundred, two hundred metres, covered in bamboo, pine and citrus. Then the hills step aside and there is water: Nanbei Lake. It is not large; the loop is about a dozen kilometres. Hills wrap it on three sides, and beyond the embankment on the south side lies Hangzhou Bay. What makes the place unusual is that mountain, lake and sea can all be seen from one spot, without a car and without a long climb. Winter is the right season: few people, strong wind, reeds still standing, citrus still on the trees.

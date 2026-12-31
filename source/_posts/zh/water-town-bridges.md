@@ -3,13 +3,14 @@ title: 水乡的桥：石拱、廊桥与八字桥
 date: 2026-12-15 10:00:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 器物
 tags:
   - 江南
   - 桥
   - 绍兴
   - 水乡
   - 步行
+img: /images/bridges/arch-bridge-reflection.jpg
 ---
 
 在水乡走路，你会发现自己的路线其实是由桥决定的。

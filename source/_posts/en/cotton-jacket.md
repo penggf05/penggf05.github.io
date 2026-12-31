@@ -3,11 +3,12 @@ title: "One Padded Cotton Jacket: Jiangnan's Old Way of Getting Through Winter"
 date: 2026-12-25 10:00:00
 lang: en
 categories:
-  - Travel
+  - Objects
 tags:
   - Jiangnan
   - Clothing
   - Craft
+img: /images/jacket/batting.jpg
 ---
 
 Winter in Jiangnan is not as cold as the north, and it also lacks the north's clear kind of cold. Damp sits against your body; indoors and outdoors differ by a few degrees; a down jacket turns clammy and steams you. The old solution was a padded cotton jacket — heavy cloth, packed cotton, and rows of hand stitching.

@@ -3,11 +3,12 @@ title: "Six in the Morning in Xitang: Why It Is Worth Staying the Night"
 date: 2026-12-24 10:00:00
 lang: en
 categories:
-  - Travel
+  - Towns
 tags:
   - Xitang
   - Water Town
   - Accommodation
+img: /images/xitang/dawncanal.jpg
 ---
 
 Everyone who has been to Xitang knows what it looks like in daylight: a river of people under the covered corridors, queues for the boats, loudspeakers explaining the scenery, stalls selling stinky tofu and water-chestnut cakes one after another. It stays busy until about five in the afternoon, thins out by six, and is more or less empty after eight.

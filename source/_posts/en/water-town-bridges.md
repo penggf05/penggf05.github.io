@@ -3,13 +3,14 @@ title: "Bridges of the Water Towns: Arches, Covered Spans and the Eight-Characte
 date: 2026-12-15 10:00:00
 lang: en
 categories:
-  - Travel
+  - Objects
 tags:
   - Jiangnan
   - Bridges
   - Shaoxing
   - Water towns
   - Walking
+img: /images/bridges/arch-bridge-reflection.jpg
 ---
 
 Walking in a water town, you slowly realise that the bridges decide your route, not the streets.

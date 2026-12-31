@@ -3,12 +3,13 @@ title: "Red-Braised Lamb Noodles: Jiangnan's Winter Breakfast"
 date: 2026-12-23 10:00:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Jiaxing
   - Tongxiang
   - Jiangnan
   - Food
+img: /images/lamb/mutton-pot.jpg
 ---
 
 Half past six on a December morning and there is already a queue outside the noodle shop. Noodles boil in one pot; beside it a deep pan of red-braised lamb mutters away. The owner lifts the noodles, ladles the broth, adds two slabs of skin-on lamb, scatters green garlic, and hands it over.

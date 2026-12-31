@@ -57,10 +57,12 @@ $(function () {
         fixStyles();
     });
 
-    /*初始化瀑布流布局*/
-    $('#articles').masonry({
-        itemSelector: '.article'
-    });
+    /*初始化瀑布流布局：新版首页用行栅格，禁用 masonry 以免卡片脱离文档流覆盖标题*/
+    if ($('#articles').children('.row.article-row').length === 0) {
+        $('#articles').masonry({
+            itemSelector: '.article'
+        });
+    }
 
     AOS.init({
         easing: 'ease-in-out-sine',

@@ -3,12 +3,13 @@ title: 冬天沿河骑车：江南河岸的三条线
 date: 2026-12-22 10:00:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 行
 tags:
   - 嘉兴
   - 江南
   - 骑行
   - 冬天
+img: /images/riverride/riverside-path.jpg
 ---
 
 江南的河岸在夏天是给游客的：柳树垂下来，遮住半条路，水面反着白光，人挤人。到了十二月，柳树只剩枝干，芦苇枯成一片土黄，骑行道上空空荡荡。

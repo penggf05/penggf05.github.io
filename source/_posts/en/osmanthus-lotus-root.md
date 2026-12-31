@@ -3,12 +3,13 @@ title: "Osmanthus Lotus Root: Jiangnan's Winter Sweet"
 date: 2026-12-22 08:40:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Jiaxing
   - Jiangnan
   - Food
   - Winter
+img: /images/lotusroot/lotus-market.jpg
 ---
 
 In December the lotus stall moves to the front of the wet market. The roots arrive in baskets still coated in mud, stacked crosswise, and the vendor crouches beside a basin, shaving skin off one length at a time. Nobody asks the price. They ask one question instead: "Is this one starchy?"

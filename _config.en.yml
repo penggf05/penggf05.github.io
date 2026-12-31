@@ -6,3 +6,10 @@
 # 与中文站分开配置的原因：--config 合并时数组会被拼接，
 # 若两边都在同一份配置里写 ignore，会变成两份规则同时生效，所有文章都被忽略。
 ignore: ['**/_posts/zh/**']
+
+# 英文站品牌与文案
+title: Lanes & Rivers
+author: Lanes & Rivers
+subtitle: Jiangnan, one lane and one river at a time
+description: A lane, a bowl of noodles, a bridge, one night's lodging. Notes on what to eat, wear, sleep in and how to get there across the Yangtze Delta, starting from Jiaxing.
+keywords: Jiangnan travel,Jiaxing,water towns,Yangtze Delta,Chinese food,Chinese crafts,Jiangsu Zhejiang travel

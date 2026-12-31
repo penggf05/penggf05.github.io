@@ -1,11 +1,54 @@
-<%- partial('_partial/bg-cover') %>
+<%
+    var zh = (config.language || 'en').indexOf('zh') === 0;
+    var order = [
+        { slug: 'food',    zh: '食',   en: 'Food',           descZh: '一碗面、一块糕、一锅菜饭', descEn: 'Noodles, rice cakes, one-pot dinners' },
+        { slug: 'stay',    zh: '住',   en: 'Stay',           descZh: '民宿、老宅、粮仓改的客房', descEn: 'Guesthouses, old houses, a converted granary' },
+        { slug: 'going',   zh: '行',   en: 'Getting Around', descZh: '一小时圈、慢车、最后一公里', descEn: 'The one-hour ring, slow trains, the last kilometre' },
+        { slug: 'objects', zh: '器物', en: 'Objects',        descZh: '伞、竹器、蓝布、暖具', descEn: 'Umbrellas, bamboo, indigo cloth, bed warmers' },
+        { slug: 'towns',   zh: '城',   en: 'Towns',          descZh: '水乡、老城、巷子与河', descEn: 'Water towns, old streets, lanes and canals' }
+    ];
+    var allCats = site.categories.toArray();
+    var findCat = function (slug) {
+        for (var i = 0; i < allCats.length; i++) {
+            if (allCats[i].path && allCats[i].path.indexOf('categories/' + slug + '/') === 0) {
+                return allCats[i];
+            }
+        }
+        return null;
+    };
+%>
 
-<main class="content">
+<main class="content topics-page">
+    <div class="container topics-container">
+        <div class="section-head topics-head">
+            <h2 class="section-title"><%= zh ? '主题' : 'Topics' %></h2>
+            <p class="section-note"><%= zh ? '衣食住行，加上走过的城' : 'Food, clothes, rooms, roads — and the towns in between' %></p>
+        </div>
 
-    <%- partial('_widget/category-cloud') %>
-
-    <% if (site.categories && site.categories.length > 0) { %>
-    <%- partial('_widget/category-radar') %>
-    <% } %>
-
+        <div class="topic-list">
+            <% order.forEach(function (item) { %>
+            <% var cat = findCat(item.slug); %>
+            <section class="topic-block">
+                <div class="topic-block-head">
+                    <h3 class="topic-block-name"><%= zh ? item.zh : item.en %></h3>
+                    <p class="topic-block-desc"><%= zh ? item.descZh : item.descEn %></p>
+                    <% if (cat) { %>
+                    <span class="topic-block-count"><%= cat.length %> <%= zh ? '篇' : 'notes' %></span>
+                    <% } %>
+                </div>
+                <% if (cat && cat.length) { %>
+                <ul class="topic-block-list">
+                    <% cat.posts.sort('date', -1).limit(6).each(function (post) { %>
+                    <li>
+                        <a href="<%- url_for(post.path) %>"><%= post.title %></a>
+                        <span class="topic-block-date"><%= date(post.date, 'YYYY.MM.DD') %></span>
+                    </li>
+                    <% }); %>
+                </ul>
+                <a class="topic-block-more" href="<%- url_for('/categories/' + item.slug + '/') %>"><%= zh ? '看全部' : 'See all' %> →</a>
+                <% } %>
+            </section>
+            <% }); %>
+        </div>
+    </div>
 </main>

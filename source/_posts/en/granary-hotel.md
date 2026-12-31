@@ -3,12 +3,13 @@ title: "Sleeping in a Granary: Rooms Inside an Old Grain Store"
 date: 2026-12-15 12:10:00
 lang: en
 categories:
-  - Travel
+  - Stay
 tags:
   - Jiangnan
   - Hotels
   - Industrial heritage
   - Architecture
+img: /images/granary/granary-exterior.jpg
 ---
 
 From outside it looks like a small round tower: grey-white rendered wall, four or five arched windows, a conical metal roof. The sign at the gate says "Grain Depot No. …", but inside there is not rice. There is a bed.

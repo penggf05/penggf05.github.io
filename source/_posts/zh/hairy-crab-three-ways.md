@@ -3,12 +3,13 @@ title: 一只蟹的三种吃法：蒸、醉、秃黄油
 date: 2026-12-15 11:40:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 食
 tags:
   - 江南
   - 大闸蟹
   - 吃食
   - 苏州
+img: /images/crab/steamed-crab.jpg
 ---
 
 十一月的江南，菜场门口开始摆出一只只捆着草绳的蟹，一动不动，偶尔吐个泡。

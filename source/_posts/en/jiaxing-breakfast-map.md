@@ -3,12 +3,13 @@ title: "A Jiaxing Breakfast Map: Shaomai, Vermicelli Soup and Savoury Tofu"
 date: 2026-12-15 10:40:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Jiaxing
   - Breakfast
   - Food
   - Jiangnan
+img: /images/breakfast/shaomai.jpg
 ---
 
 At half past six the sky is barely light, and the breakfast shop on the corner has already stacked its bamboo steamers chest-high.

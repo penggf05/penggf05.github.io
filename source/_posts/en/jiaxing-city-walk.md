@@ -3,13 +3,14 @@ title: "A Day on Foot in Jiaxing: South Lake, Meiwan Street, Yuehe and the Three
 date: 2026-12-14 09:30:00
 lang: en
 categories:
-  - Travel
+  - Towns
 tags:
   - Jiaxing
   - City Walk
   - South Lake
   - Yuehe
   - Jiangnan
+img: /images/jiaxing/south-lake.jpg
 ---
 
 Jiaxing is not a city people travel to on purpose. It sits between Shanghai, Hangzhou and Suzhou, an hour away from each by high-speed rail, and most travellers only ever see its platform. That is exactly why it works so well on foot: the lake is already there, the old streets are already there, a canal runs straight through the middle, and when your legs give out you sit down anywhere, order a bowl of noodles and two zongzi, and the day is gone.

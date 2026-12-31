@@ -3,13 +3,14 @@ title: "Oil Dunzi: The Winter Street Snack of Radish, Batter and One Hot Wok"
 date: 2026-12-30 08:40:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Jiaxing
   - Pinghu
   - Food
   - Winter
   - Street Food
+img: /images/youdunzi/stall.jpg
 ---
 
 Winter in a Jiangnan town has two sounds. One is wind moving through quilts hung on bamboo poles. The other is frying oil. At 4:30 in the afternoon, outside a primary school, a stall lights up its wok and the vendor knocks a long-handled metal mould against the rim — *tak* — and something golden drops into the oil, rolls over, floats. Children crowd in, hand over coins, take a paper bag, and walk away blowing on their fingers. Around Jiaxing and Pinghu this is called *youdunzi*, "oil dumpling." Head north to Shanghai and the name stays the same; head south toward Hangzhou and more people call it a radish-shred pancake.

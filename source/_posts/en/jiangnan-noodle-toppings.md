@@ -3,13 +3,14 @@ title: "Toppings: What Really Makes a Bowl of Jiangnan Noodles"
 date: 2026-12-15 08:40:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Jiaxing
   - Noodles
   - Food
   - Jiangnan
   - Suzhou
+img: /images/noodles/suzhou-red-soup-noodle.jpg
 ---
 
 At 7:30 in the morning, the glass cabinet of an old noodle shop in Jiaxing already holds a neat row of small white dishes: braised pork, deep-fried fish, braised pork knuckle, shredded eel, river shrimp, a vegetarian mix. You point at one, the cook picks it up. You point at two, and he does not blink — he just slides the bowl over a little to make room.

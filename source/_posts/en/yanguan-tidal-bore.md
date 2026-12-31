@@ -3,12 +3,13 @@ title: "Waiting for the Tide at Yanguan, Haining"
 date: 2026-12-15 13:10:00
 lang: en
 categories:
-  - Travel
+  - Getting Around
 tags:
   - Haining
   - Yanguan
   - Tidal bore
   - Transport
+img: /images/tide/tidal-bore.jpg
 ---
 
 The counter-intuitive thing about watching the Qiantang bore is this: you are not going to see water. You are going to wait for a time.

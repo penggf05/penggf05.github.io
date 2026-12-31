@@ -3,13 +3,14 @@ title: "Seven Days in One Backpack: Dressing for a Jiangnan Winter"
 date: 2026-12-17 10:00:00
 lang: en
 categories:
-  - Travel
+  - Getting Around
 tags:
   - Packing
   - Jiangnan
   - Clothing
   - Winter
   - Practical
+img: /images/packing/open-backpack.jpg
 ---
 
 Seven days of travel does not mean seven outfits.

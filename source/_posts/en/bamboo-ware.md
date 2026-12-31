@@ -3,11 +3,12 @@ title: "Bamboo in the Jiangnan Kitchen: Steamers, Baskets and a Chair That Lasts
 date: 2026-12-29 10:00:00
 lang: en
 categories:
-  - Travel
+  - Objects
 tags:
   - Jiangnan
   - Objects
   - Craft
+img: /images/bamboo/workshop.jpg
 ---
 
 Every Jiangnan kitchen keeps a few bamboo things: steamer baskets, a shopping basket, drying trays, a food cover. They are not as bright as stainless steel and not as cheap as plastic, but without them plenty of small jobs go wrong — buns steam up soggy instead of light, greens can't be spread out to dry, rice has nowhere to sit that keeps the damp off. Step outside and there is a bamboo chair by the door, its seat polished to a shine, creaking as you sit down. Bamboo ware here is not antique; it is in daily use.

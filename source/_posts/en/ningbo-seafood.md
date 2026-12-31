@@ -3,11 +3,12 @@ title: "Ningbo's Freshness Comes in Three Layers: Salted Sides, a Bowl of Soup, 
 date: 2026-12-24 08:40:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Ningbo
   - Seafood
   - Food
+img: /images/ningbo/xianxie.jpg
 ---
 
 The first breakfast I had in Ningbo arrived as three things at once: a small plate of salted crab, a bowl of plain rice porridge, and a dish of pickles. The porridge was bland, the crab was salty, and eaten together they made sense. Locals have a word for this category of food — *xiafan*, "what sends the rice down." It is never the star of the meal.

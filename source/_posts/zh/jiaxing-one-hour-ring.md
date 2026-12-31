@@ -3,12 +3,13 @@ title: 从嘉兴出发的一小时圈：六个当天能回的城
 date: 2026-12-15 12:40:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 行
 tags:
   - 嘉兴
   - 出行
   - 高铁
   - 长三角
+img: /images/ring/train-window.jpg
 ---
 
 嘉兴的位置很好，好在它自己不太出名。

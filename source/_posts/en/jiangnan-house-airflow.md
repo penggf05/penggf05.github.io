@@ -3,13 +3,14 @@ title: "Orientation and Cross-Breeze: How Jiangnan's Old Houses Breathe"
 date: 2026-12-15 09:20:00
 lang: en
 categories:
-  - Travel
+  - Stay
 tags:
   - Jiangnan
   - Architecture
   - Houses
   - Homestays
   - Jiaxing
+img: /images/house/courtyard-skywell.jpg
 ---
 
 Stay in an old Jiangnan house for the first time and two things will unsettle you: it is dark indoors even at noon, and the draught through the hall is strong enough to slam a door.

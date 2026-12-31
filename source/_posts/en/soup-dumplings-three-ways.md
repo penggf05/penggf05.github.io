@@ -3,13 +3,14 @@ title: "Xiaolong, Tangbao, Shengjian: The Three Soup Dumplings of Jiangnan"
 date: 2026-12-17 08:40:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Shanghai
   - Suzhou
   - Jiangnan
   - Food
   - Breakfast
+img: /images/dumplings/steamer-basket.jpg
 ---
 
 The best fifteen minutes of a winter morning in Jiangnan are spent at a greasy wooden table, waiting for a bamboo steamer to be lifted off the flame.

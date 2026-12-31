@@ -3,13 +3,14 @@ title: "Driving, High-Speed Rail, Coach: Counting the Trip in the Yangtze Delta"
 date: 2026-12-21 09:20:00
 lang: en
 categories:
-  - Travel
+  - Getting Around
 tags:
   - Transport
   - Delta
   - Driving
   - High Speed Rail
   - Practical
+img: /images/transport/hsr-platform.jpg
 ---
 
 Jiaxing to Shanghai, Hangzhou, Suzhou or Huzhou — drive or take the train?

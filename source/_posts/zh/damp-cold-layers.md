@@ -3,12 +3,13 @@ title: 湿冷不是冷：江南冬天的穿衣逻辑
 date: 2026-12-22 09:20:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 住
 tags:
   - 嘉兴
   - 江南
   - 穿衣
   - 冬天
+img: /images/dampcold/damp-laundry.jpg
 ---
 
 北方来的朋友在嘉兴过一个冬天，通常会说出同一句话："明明才三五度，怎么比我们那儿零下十度还冷。"

@@ -3,12 +3,13 @@ title: "Jiangnan in the Rain: Arcades, Eaves and Teahouses"
 date: 2026-12-15 13:40:00
 lang: en
 categories:
-  - Travel
+  - Getting Around
 tags:
   - Jiangnan
   - Rain
   - Xitang
   - Teahouses
+img: /images/rain/arcade-in-rain.jpg
 ---
 
 Rain in Jiangnan is not an accident, it is the climate. More than a hundred wet days a year, a plum-rain season that lasts a month, and winters of fine drizzle that simply do not stop.

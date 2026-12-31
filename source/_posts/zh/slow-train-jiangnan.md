@@ -3,13 +3,14 @@ title: 绿皮车上的江南：一个人坐一小时四十分钟的慢车
 date: 2026-12-18 09:20:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 行
 tags:
   - 嘉兴
   - 上海
   - 绿皮车
   - 慢车
   - 交通
+img: /images/slowtrain/carriage.jpg
 ---
 
 嘉兴到上海，高铁二十六分钟。同一段路，普速车要一个半小时到一小时四十分钟。

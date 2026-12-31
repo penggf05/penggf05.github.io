@@ -3,11 +3,12 @@ title: "The Sweaters of Puyuan: How a Small Town Turned Knitwear Into a Trade"
 date: 2026-12-28 09:20:00
 lang: en
 categories:
-  - Travel
+  - Objects
 tags:
   - Tongxiang
   - Puyuan
   - Clothing
+img: /images/puyuan/machine.jpg
 ---
 
 Most people first hear the name Puyuan attached to a single phrase: the sweater town. It sits north of Tongxiang, with a branch of the Grand Canal cutting through the middle, an old temple on the old street and a newly built pagoda that nobody quite needs. Walk fifteen minutes south, though, and the picture changes completely: rows of trading halls, loading trucks, men and women dragging fat black plastic bags, the air carrying wool and sizing agent. A very large share of the country's knitwear is boxed up and shipped out from this one town.

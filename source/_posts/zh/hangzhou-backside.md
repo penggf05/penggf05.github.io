@@ -3,11 +3,12 @@ title: 杭州的背面：运河、馒头山与几间旧厂房
 date: 2026-12-25 08:40:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 城
 tags:
   - 杭州
   - 运河
   - 城市漫步
+img: /images/hangzhou/gongchen-bridge.jpg
 ---
 
 去杭州的人多半只走一条线：西湖、灵隐、河坊街。这条线很好，但它是被反复擦过的那一面，干净、明亮、随时有人替你安排好下一步。

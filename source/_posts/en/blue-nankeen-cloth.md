@@ -3,12 +3,13 @@ title: "Blue Nankeen: How Many Hands Does One Cloth Take?"
 date: 2026-12-15 14:10:00
 lang: en
 categories:
-  - Travel
+  - Objects
 tags:
   - Jiangnan
   - Indigo
   - Craft
   - Tongxiang
+img: /images/indigo/drying-cloth.jpg
 ---
 
 On the old streets of Jiangnan, blue nankeen is the easiest thing to dismiss as tourist merchandise: indigo cloth with small white flowers, made into bags, aprons and tablecloths, sold for anything from a few coins to a few hundred.

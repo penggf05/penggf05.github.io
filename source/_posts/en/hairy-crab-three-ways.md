@@ -3,12 +3,13 @@ title: "One Crab, Three Ways: Steamed, Drunken, and Pure Roe"
 date: 2026-12-15 11:40:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Jiangnan
   - Hairy crab
   - Food
   - Suzhou
+img: /images/crab/steamed-crab.jpg
 ---
 
 In November, crab sellers appear at the entrance to every market: animals bound with straw, motionless, occasionally blowing a bubble.

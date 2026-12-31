@@ -3,12 +3,13 @@ title: "Tangqi: A Canal Town That Still Works for a Living"
 date: 2026-12-31 10:00:00
 lang: en
 categories:
-  - Travel
+  - Towns
 tags:
   - Hangzhou
   - Canal
   - Old Town
   - Itinerary
+img: /images/tangqi/bridge.jpg
 ---
 
 Many water towns in this region are daytime sets for visitors: lights on at nine, shutters down by nightfall, a canal kept for photographs. Tangqi is different. North of Hangzhou, on the Grand Canal, it still carries working traffic — flat-bottomed barges loaded with sand, gravel or containers, one after another, sliding slowly beneath a seven-arch stone bridge, a diesel engine thumping at the stern. The old street runs along the canal; under the covered walkway there are rice-cake stalls, teahouses and shops selling dried loquats. This is a town still doing its job. Visitors are only part of it.

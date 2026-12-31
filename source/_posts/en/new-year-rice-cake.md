@@ -3,13 +3,14 @@ title: "A Block of Rice Cake: The Most Labour-Intensive Food of the Lunar Decemb
 date: 2026-12-31 08:40:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Jiaxing
   - Ningbo
   - Food
   - Winter
   - Traditions
+img: /images/niangao/pounding.jpg
 ---
 
 In the last month of the lunar year, villages across Jiangnan acquire a new sound: a wooden mallet striking a stone mortar, once, then again, loud enough to carry across two or three houses. Someone is pounding rice cake. The rice flour has just been steamed and is scalding; it goes into the mortar, and two people work as one — one lifts the mallet, one turns the mass — pounding while it is hot, until no grains remain and the mass can be pulled into a thread. Stop for a cigarette and the dough cools and sets, and no amount of pounding will move it. This is not work for one person, and not work that can wait.

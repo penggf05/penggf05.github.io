@@ -3,7 +3,7 @@ title: 丝绸的另一面：从一颗蚕茧到一床被面
 date: 2026-12-16 09:30:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 器物
 tags:
   - 桐乡
   - 湖州
@@ -11,6 +11,7 @@ tags:
   - 蚕丝
   - 手艺
   - 江南
+img: /images/silk/cocoons.jpg
 ---
 
 五月末的桐乡，路边桑树被剪得只剩半人高。

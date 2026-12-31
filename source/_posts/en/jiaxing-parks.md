@@ -3,11 +3,12 @@ title: "Jiaxing's Parks: Where the Locals Actually Spend Their Weekend"
 date: 2026-12-29 09:20:00
 lang: en
 categories:
-  - Travel
+  - Towns
 tags:
   - Jiaxing
   - City
   - Walking
+img: /images/parks/tai-chi.jpg
 ---
 
 Tourists in Jiaxing usually follow the same line: South Lake, Yuehe, Meiwan Street. Locals do something else — they go to the parks. Jiaxing's parks are small, free, close to one another, and not especially new. But they keep their own timetable: tai chi and running at dawn, sunshine and chess mid-morning, children and basketball in the afternoon, square dancing at dusk. If you want to know what a city is really like, sit in one of its parks for half a day; it tells you more than ten sights.

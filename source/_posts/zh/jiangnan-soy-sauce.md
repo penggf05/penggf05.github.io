@@ -3,7 +3,7 @@ title: 江南的酱：一缸酱油、一只酱鸭、一碟酱菜
 date: 2026-12-16 08:40:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 食
 tags:
   - 嘉兴
   - 绍兴
@@ -11,6 +11,7 @@ tags:
   - 吃食
   - 酱园
   - 江南
+img: /images/soysauce/vat-yard.jpg
 ---
 
 江南人吃饭，桌上总有一小碟颜色很深的东西。

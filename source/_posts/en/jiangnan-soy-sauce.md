@@ -3,7 +3,7 @@ title: "Jiangnan's Soy: A Vat of Sauce, a Hanging Duck, a Dish of Pickles"
 date: 2026-12-16 08:40:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Jiaxing
   - Shaoxing
@@ -11,6 +11,7 @@ tags:
   - Food
   - Soy Sauce
   - Jiangnan
+img: /images/soysauce/vat-yard.jpg
 ---
 
 In Jiangnan, there is always one small dish of something very dark on the table.

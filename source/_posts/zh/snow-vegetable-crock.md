@@ -3,11 +3,12 @@ title: 一缸雪里蕻：江南冬天的腌菜怎么做、怎么吃
 date: 2026-12-25 09:20:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 食
 tags:
   - 江南
   - 吃食
   - 腌菜
+img: /images/snowgreen/fresh-greens.jpg
 ---
 
 江南的冬天，菜场里会出现一种很占地方的菜：深绿叶子、浅绿茎、捆成一大把，叶背有一层银灰，摸起来有点像蜡。它就是雪里蕻。

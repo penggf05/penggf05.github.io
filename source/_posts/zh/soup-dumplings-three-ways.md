@@ -3,13 +3,14 @@ title: 小笼、汤包、生煎：三种"有汤的包子"怎么分、怎么吃
 date: 2026-12-17 08:40:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 食
 tags:
   - 上海
   - 苏州
   - 靖江
   - 吃食
   - 江南
+img: /images/dumplings/steamer-basket.jpg
 ---
 
 冬天的江南，早上最值得花掉的十五分钟，是坐在一张油腻的木桌前，等一笼刚出笼的东西。

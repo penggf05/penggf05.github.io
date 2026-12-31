@@ -3,12 +3,13 @@ title: "The One-Hour Ring Around Jiaxing: Six Cities You Can Do in a Day"
 date: 2026-12-15 12:40:00
 lang: en
 categories:
-  - Travel
+  - Getting Around
 tags:
   - Jiaxing
   - Transport
   - High-speed rail
   - Yangtze Delta
+img: /images/ring/train-window.jpg
 ---
 
 Jiaxing has a good position, precisely because it is not famous.

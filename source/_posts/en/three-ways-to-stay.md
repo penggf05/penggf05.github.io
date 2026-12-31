@@ -3,11 +3,12 @@ title: "Hostel, Homestay or Hotel: Three Ways to Sleep Alone"
 date: 2026-12-23 08:40:00
 lang: en
 categories:
-  - Travel
+  - Stay
 tags:
   - Jiangnan
   - Accommodation
   - Solo Travel
+img: /images/stay/hostel-dorm.jpg
 ---
 
 Travel alone and where you sleep stops being about sleeping. It decides what time you get up, who you talk to in the evening, and where your day starts — whether the trip becomes a list of places seen or a handful of places you actually got to know.

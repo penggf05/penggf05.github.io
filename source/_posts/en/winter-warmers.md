@@ -3,12 +3,13 @@ title: "Copper Bed Warmers, Hot-Water Bottles and Foot Stoves: How Jiangnan Heat
 date: 2026-12-31 09:20:00
 lang: en
 categories:
-  - Travel
+  - Objects
 tags:
   - Jiaxing
   - Objects
   - Winter
   - Daily Life
+img: /images/warmers/copper.jpg
 ---
 
 Jiangnan has no central heating. Five degrees outside, five degrees inside. Daylight hours are survived by sunshine and movement; the night is survived with one thing: a vessel filled with boiling water. The old-fashioned version is a copper bed warmer, flattened and round, with a screw lid and a lifting ear. Fill it, push it under the quilt, and half an hour later you climb in and find a warm circle at your feet. The newer version is a rubber hot-water bottle in a cloth cover, held against the stomach. The older still is a copper foot stove, charcoal ash smouldering inside, feet resting on top, warmth travelling from the sole upward. None of it is advanced technology. All of it solved the Jiangnan winter night.

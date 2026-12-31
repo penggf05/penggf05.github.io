@@ -3,12 +3,13 @@ title: 海宁盐官：等一次潮的几个小时
 date: 2026-12-15 13:10:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 行
 tags:
   - 海宁
   - 盐官
   - 观潮
   - 出行
+img: /images/tide/tidal-bore.jpg
 ---
 
 观潮这件事，最反直觉的一点是：你不是去看水，是去等一个时间。

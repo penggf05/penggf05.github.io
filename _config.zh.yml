@@ -9,3 +9,10 @@ url: https://bazarwoo.com/zh
 root: /zh/
 public_dir: public_zh
 ignore: ['**/_posts/en/**']
+
+# 中文站品牌与文案
+title: 巷与河
+author: 巷与河
+subtitle: 从嘉兴出发，走江南的衣食住行
+description: 一条巷子、一碗面、一座桥、一夜的住处。以嘉兴为起点，写长三角的衣、食、住、行。
+keywords: 江南旅行,嘉兴旅行,水乡古镇,长三角旅行,江南美食,江南手艺,江南攻略

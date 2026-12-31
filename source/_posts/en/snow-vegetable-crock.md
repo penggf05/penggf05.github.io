@@ -3,11 +3,12 @@ title: "A Crock of Snow Vegetable: How Jiangnan Pickles Its Winter Greens"
 date: 2026-12-25 09:20:00
 lang: en
 categories:
-  - Travel
+  - Food
 tags:
   - Jiangnan
   - Food
   - Pickles
+img: /images/snowgreen/fresh-greens.jpg
 ---
 
 In winter, one vegetable takes up a lot of room in Jiangnan markets: long dark green leaves, pale green stems, sold in big bundles, with a silvery bloom on the underside of the leaf that feels faintly waxy. This is *xuelihong*, snow vegetable.

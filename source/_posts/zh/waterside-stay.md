@@ -3,7 +3,7 @@ title: 水边住一晚：潮气、霉味和一间房的除湿办法
 date: 2026-12-16 10:00:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 住
 tags:
   - 西塘
   - 乌镇
@@ -11,6 +11,7 @@ tags:
   - 住宿
   - 江南
   - 实用
+img: /images/waterside/waterside-room.jpg
 ---
 
 订房时看到"临水第一排""推窗见河"，多数人心里一热就下单了。

@@ -3,13 +3,14 @@ title: 一个双肩包装七天：江南冬春的穿衣与打包清单
 date: 2026-12-17 10:00:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 行
 tags:
   - 打包
   - 江南
   - 穿衣
   - 冬季
   - 实用
+img: /images/packing/open-backpack.jpg
 ---
 
 七天的旅行，不是带七套衣服。

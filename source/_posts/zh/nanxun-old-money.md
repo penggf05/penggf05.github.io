@@ -3,13 +3,14 @@ title: 南浔：一个镇的富贵史，和它留下的三种房子
 date: 2026-12-18 10:00:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 城
 tags:
   - 南浔
   - 湖州
   - 江南
   - 建筑
   - 古镇
+img: /images/nanxun/hundred-houses.jpg
 ---
 
 水乡古镇大多是"一条河、两条街"，南浔不太一样。

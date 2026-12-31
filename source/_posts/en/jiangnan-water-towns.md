@@ -3,12 +3,13 @@ title: "Three Days in the Jiangnan Water Towns: Wuzhen, Xitang, Nanxun"
 date: 2026-12-04 16:00:00
 lang: en
 categories:
-  - Travel
+  - Towns
 tags:
   - Jiangnan
   - Water Towns
   - Weekend
   - High-speed Rail
+img: /images/jiangnan/wuzhen-aerial.jpg
 ---
 
 From Jiaxing, Wuzhen is a bit over an hour north, Xitang half an hour east, and Nanxun an hour west. Three towns inside the same web of canals, yet they have completely different temperaments: Wuzhen feels like a carefully curated exhibition, Xitang is a covered street where people still live their lives, and Nanxun carries the quiet residue of old money.

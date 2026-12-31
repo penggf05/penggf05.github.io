@@ -3,11 +3,12 @@ title: "Suzhou Beyond Pingjiang Road: Three Lanes Worth Walking"
 date: 2026-12-28 10:00:00
 lang: en
 categories:
-  - Travel
+  - Towns
 tags:
   - Suzhou
   - Lanes
   - Walking
+img: /images/suzhou/daru-lane.jpg
 ---
 
 Pingjiang Road is the street that looks most like "Suzhou" and is also the most crowded. Canal on one side, stone slabs on the other, white walls photographed into thousands of phones. But the charm of the old city is not on that much-photographed street. It hides in the three- and four-metre lanes that branch off it: lanes where people hang out washing, where there are noodle shops and second-hand bookshops. Five minutes in, the crowd noise falls behind you.

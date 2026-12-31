@@ -3,13 +3,14 @@ title: 江南老房子的朝向与穿堂风
 date: 2026-12-15 09:20:00
 lang: zh-CN
 categories:
-  - 旅行
+  - 住
 tags:
   - 江南
   - 民居
   - 建筑
   - 住宿
   - 嘉兴
+img: /images/house/courtyard-skywell.jpg
 ---
 
 第一次住进江南的老宅子，多数人会被两件事吓到：一是白天屋里也暗，二是穿堂风大得能把门吹响。
