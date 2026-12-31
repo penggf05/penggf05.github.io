@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Lanes and Rivers">
+  <rect width="64" height="64" rx="5" fill="#9c4632"/>
+  <g fill="none" stroke="#f6f3ec" stroke-linecap="round" stroke-width="2.1">
+    <path d="M11.5 33.5C21 22.8 43 22.8 52.5 33.5"/>
+    <path d="M9 33.5h46"/>
+    <path d="M21.5 26.6v-5.2M32 23.3v-6.4M42.5 26.6v-5.2" stroke-width="1.7"/>
+    <path d="M14.5 41.6h35" stroke-width="1.5"/>
+    <path d="M17 41.6c7.5 7.2 22.5 7.2 30 0" opacity=".55" stroke-width="1.6"/>
+  </g>
+</svg>
